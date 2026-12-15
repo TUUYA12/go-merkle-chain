@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+streamlit
+requests
+python-dotenv
+gigachat
+langchain-gigachat
+langchain-core
+scikit-learn
+pypdf
+python-docx
+pandas
+openpyxl
+aiogram
